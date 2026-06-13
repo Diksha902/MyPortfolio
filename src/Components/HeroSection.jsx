@@ -7,16 +7,17 @@ import {
   personeName,
   name,
 } from "./data/constants";
-import { FaGithub, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaFacebook, FaInstagram,FaLinkedinIn } from "react-icons/fa";
 import { property } from "three/tsl";
 import { SiCoop } from "react-icons/si";
 
 const buttons = [
-  { id: 1, icon: <FaGithub />, name: "Github" },
-  { id: 2, icon: <FaFacebook />, name: "Facebook" },
-  { id: 3, icon: <FaInstagram />, name: "Instagram" },
+  { id: 1, icon: <FaGithub />, name: "Github" ,    link: "https://github.com/Diksha902"},
+    { id: 2, icon: <FaLinkedinIn />, name: "LinkedIn" ,    link: "www.linkedin.com/in/dikshaptl09" },
+  // { id: 3, icon: <FaFacebook />, name: "Facebook" },
+  // { id: 4, icon: <FaInstagram />, name: "Instagram" },
 ];
-
+      
 const Hero = () => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [isInView, setIsInView] = useState(false);
@@ -181,9 +182,10 @@ const Hero = () => {
                     </button>
                   </div>
                   <div className="flex justify-center items-center space-x-4">
-                    {buttons.map(({ id, icon, name }) => (
+                    {buttons.map(({ id, icon, name,link}) => (
                       <button
                         key={id}
+                        onClick={() => window.open(link, "_blank")}
                         className="relative rounded-full p-2 border-2 ml-5 border-primary text-2xl text-primary 
                       transition-colors hover:scale-105 z-[100]"
                         aria-label={name}

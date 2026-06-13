@@ -1,12 +1,13 @@
 import React from "react";
 import { Variants, randomNumberBetween, contactText1 } from "./data/constants";
-import { FaGithub, FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaFacebook, FaInstagram,FaLinkedinIn } from "react-icons/fa";
 import { motion, stagger, useAnimate, animate, scale } from "framer-motion";
 
 const buttons = [
-  { id: 1, icon: <FaGithub />, name: "Github" },
-  { id: 2, icon: <FaFacebook />, name: "Facebook" },
-  { id: 3, icon: <FaInstagram />, name: "Instagram" },
+  { id: 1, icon: <FaGithub />, name: "Github" ,    link: "https://github.com/Diksha902"},
+    { id: 2, icon: <FaLinkedinIn />, name: "LinkedIn" ,    link: "https://www.linkedin.com/in/dikshaptl09/" },
+  // { id: 3, icon: <FaFacebook />, name: "Facebook" },
+  // { id: 4, icon: <FaInstagram />, name: "Instagram" },
 ];
 
 const ContactSection = () => {
@@ -95,19 +96,18 @@ const ContactSection = () => {
                 </motion.span>
               ))}
             </h2>
-            <p className="text-[15px] opacity-[75%] font-light mt-3">
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam, odit repudiandae iste ducimus 
-                itaque fugit, esse officia suscipit sit nulla inventore accusamus est cumque, 
-                harum facilis delectus voluptates nisi eos?
+            <p className="text-[15px] text-justify opacity-[85%]   font-light mr-[90px] mt-[24px] ">
+                Open to software development, web application, and AI-related opportunities. Feel free to get in touch to discuss projects, collaborations, or career opportunities.
             </p>
             <div className="text-[30px] font-semibold mt-[30px] underline">
               +1 437-937-0923
             </div>
             <ul className="flex mt-[60px] mb-[30px]">
                  <div className="flex justify-left items-center space-x-4">
-                    {buttons.map(({ id, icon, name }) => (
+                    {buttons.map(({id, icon, name,link}) => (
                       <button
                         key={id}
+                        onClick={() => window.open(link, "_blank")}
                         className="relative rounded-full p-2 border-2 ml-5 border-primary text-2xl text-primary 
                       transition-colors hover:scale-105 z-[100]"
                         aria-label={name}

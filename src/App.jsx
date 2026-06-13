@@ -4,7 +4,7 @@ import ThreeBackground from "./Components/ThreeBackground";
 
 const NavBar = lazy(()=> import("./Components/NavBar"))
 const Hero = lazy(()=> import("./Components/HeroSection"))
-const NumbersSection = lazy(()=> import("./Components/NumbersSection"))
+// const NumbersSection = lazy(()=> import("./Components/NumbersSection"))
 const ServicesSection = lazy(()=> import("./Components/ServicesSection"))
 const WhyMe = lazy(()=> import("./Components/WhyMe"))
 const ProjectSection = lazy(()=> import("./Components/ProjectSection"))
@@ -28,7 +28,7 @@ export default function App() {
         >
         <NavBar/>
         <Hero/>
-        <NumbersSection/>
+        {/* <NumbersSection/> */}
         <ServicesSection/>
         <WhyMe/>
         <ProjectSection/>

@@ -67,7 +67,7 @@ export const randomNumberBetween = (min, max)=> {
 };
 
 export const role = "FULLSTACK DEVEPLOPER" .split("");
-export const description = "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor tempora voluptatibus, error placeat deleniti ad itaque suscipit sint omnis accusantium ab eaque distinctio quas. Amet odio harum doloremque et voluptatibus." .split("");
+export const description = "Software Developer with experience in developing and maintaining web applications using Angular, JavaScript, React, and related technologies. Experienced in collaborating with cross-functional teams, improving application performance, and delivering user-focused solutions in professional environments. In addition to web development, has hands-on experience in machine learning, computer vision, and deep learning projects, including object detection, image processing, and predictive analytics. Adaptable to new technologies and committed to building scalable, efficient, and high-quality software solutions that address real-world business needs." .split("");
 export const name = "Hello , I'm ".split("");
 export const personeName = "Diksha Patel".split("");
 
@@ -76,21 +76,22 @@ export const personeName = "Diksha Patel".split("");
 export const services =[
   {
     id:1,
-    title:"Ui/Ux Design",
+    title:"Frontend Developer",
     src: "https://img.icons8.com/?size=100&id=7UppuczBBxEu&format=png&color=40C057",
-    description:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor tempora voluptatibus, error placeat deleniti ad itaque suscipit sint omnis accusantium ab eaque distinctio quas. Amet odio harum doloremque et voluptatibus."
+    description:"Develop responsive, accessible, and user-centric web applications using Angular, React, JavaScript, HTML, CSS, and Bootstrap. Focused on creating intuitive interfaces, optimizing performance, and delivering seamless user experiences across modern web platforms.",
+
   },
   {
     id:2,
     title:"Angular Development",
     src: "https://img.icons8.com/?size=100&id=DzQFf09l3D1p&format=png&color=40C057",
-    description:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor tempora voluptatibus, error placeat deleniti ad itaque suscipit sint omnis accusantium ab eaque distinctio quas. Amet odio harum doloremque et voluptatibus."
+    description:"Develop scalable and maintainable Angular applications with a focus on performance, code quality, and user experience. Utilize Angular's features to build robust single-page applications that meet modern web standards."
   },
   {
     id:3,
-    title:"Web development",
+    title:"AI & Machine Learning",
     src: "https://img.icons8.com/?size=100&id=OTlhcalmkiBX&format=png&color=40C057",
-    description:"Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolor tempora voluptatibus, error placeat deleniti ad itaque suscipit sint omnis accusantium ab eaque distinctio quas. Amet odio harum doloremque et voluptatibus."
+    description:"Develop intelligent solutions using Machine Learning, Deep Learning, and Computer Vision techniques. Hands-on experience with image processing, object detection, sentiment analysis, and predictive modeling using Python, PyTorch, and TensorFlow.."
   }
 ];
 

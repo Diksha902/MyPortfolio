@@ -13,7 +13,7 @@ import { SiCoop } from "react-icons/si";
 
 const buttons = [
   { id: 1, icon: <FaGithub />, name: "Github" ,    link: "https://github.com/Diksha902"},
-    { id: 2, icon: <FaLinkedinIn />, name: "LinkedIn" ,    link: "www.linkedin.com/in/dikshaptl09" },
+    { id: 2, icon: <FaLinkedinIn />, name: "LinkedIn" ,    link: "https://www.linkedin.com/in/dikshaptl09/" },
   // { id: 3, icon: <FaFacebook />, name: "Facebook" },
   // { id: 4, icon: <FaInstagram />, name: "Instagram" },
 ];

@@ -7,17 +7,32 @@ import {
   personeName,
   name,
 } from "./data/constants";
-import { FaGithub, FaFacebook, FaInstagram,FaLinkedinIn } from "react-icons/fa";
+import {
+  FaGithub,
+  FaFacebook,
+  FaInstagram,
+  FaLinkedinIn,
+} from "react-icons/fa";
 import { property } from "three/tsl";
 import { SiCoop } from "react-icons/si";
 
 const buttons = [
-  { id: 1, icon: <FaGithub />, name: "Github" ,    link: "https://github.com/Diksha902"},
-    { id: 2, icon: <FaLinkedinIn />, name: "LinkedIn" ,    link: "https://www.linkedin.com/in/dikshaptl09/" },
+  {
+    id: 1,
+    icon: <FaGithub />,
+    name: "Github",
+    link: "https://github.com/Diksha902",
+  },
+  {
+    id: 2,
+    icon: <FaLinkedinIn />,
+    name: "LinkedIn",
+    link: "https://www.linkedin.com/in/dikshaptl09/",
+  },
   // { id: 3, icon: <FaFacebook />, name: "Facebook" },
   // { id: 4, icon: <FaInstagram />, name: "Instagram" },
 ];
-      
+
 const Hero = () => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [isInView, setIsInView] = useState(false);
@@ -101,7 +116,6 @@ const Hero = () => {
                       key={i}
                     >
                       {word}
-                      
                     </motion.span>
                   ))}{" "}
                   <span className="text-transparent font-bold bg-clip-text bg-primary">
@@ -182,7 +196,7 @@ const Hero = () => {
                     </button>
                   </div>
                   <div className="flex justify-center items-center space-x-4">
-                    {buttons.map(({ id, icon, name,link}) => (
+                    {buttons.map(({ id, icon, name, link }) => (
                       <button
                         key={id}
                         onClick={() => window.open(link, "_blank")}
@@ -201,54 +215,60 @@ const Hero = () => {
             <div className="lg:h-full md:flex">
               <div className="flex w-full h-96 min-h-[24rem] lg:min-h-[none] lg:w-full items-center relative">
                 <div
-                  className="absolute z-0 top-1/2 -translate-y-1/2 w-5/6 right-0 h-[calc(80%+20px)] bg-primary blur-3xl rounded-full
-                  hidden lg:block"
+                  className="absolute z-0 top-1/2 -translate-y-1/2 w-5/6 right-0 h-[calc(80%+20px)] rounded-full hidden lg:block"
+  style={{ background: "rgba(34,197,94,0.12)", filter: "blur(60px)" }}
                 ></div>
                 <div
-                  className="absolute max-h-full z-10 p-2 -translate-y-1/2 top-1/2 lg:right-3 md:right-40 sm:right-16 rounded-full
-                  shadow-lg border-2 border-primary overflow-hidden"
-                >
-                  <motion.div
-                    initial={false}
-                    animate={
-                      isLoaded && isInView
-                        ? {
-                            WebkitMaskImage:
-                              "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 0px,rgba(0,0,0,1) 0px,rgba(0,0,0,1) 30px)",
-                            maskImage:
-                              "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 0px, rgba(0,0,0,1) 0px,rgba(0,0,0,1) 30px)",
-                          }
-                        : {
-                            WebkitMaskImage:
-                              "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 30px,rgba(0,0,0,1) 30px,rgba(0,0,0,1) 30px)",
-                            maskImage:
-                              "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 30px,rgba(0,0,0,1) 30px,rgba(0,0,0,1) 30px)",
-                          }
-                    }
-                    transition={{ duration: 1, delay: 1 }}
-                    onViewportEnter={() => setIsInView(true)}
-                  >
-                    {isLoadeding && (
-                      <div className="flex justify-center items-center h-full">
-                        <div className="loader">Loading ...</div>
-                      </div>
-                    )}
-                    <img
-                      src="/HeroPic.jpeg"
-                      alt="hero picture"
-                      width={400}
-                      height="auto"
-                      onLoad={() => {
-                        setIsLoaded(true);
-                        setIsLoadeding(false);
-                      }}
-                      className="rounded-full object-cover"
-                      style={{
-                        display: isLoaded ? "block" : "none",
-                      }}
-                    />
-                  </motion.div>
-                </div>
+  className="
+    absolute
+    top-1/2
+    -translate-y-1/2
+    lg:right-3
+    md:right-40
+    sm:right-16
+    w-[420px]
+    h-[420px]
+    rounded-full
+    border-2
+    border-primary
+    overflow-hidden
+    shadow-[0_0_40px_8px_rgba(34,197,94,0.35)]
+  "
+>
+  <motion.div
+    className="w-full h-full"
+    initial={false}
+    animate={
+      isLoaded && isInView
+        ? {
+            WebkitMaskImage: "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 0px,rgba(0,0,0,1) 0px,rgba(0,0,0,1) 30px)",
+            maskImage: "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 0px,rgba(0,0,0,1) 0px,rgba(0,0,0,1) 30px)",
+          }
+        : {
+            WebkitMaskImage: "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 30px,rgba(0,0,0,1) 30px,rgba(0,0,0,1) 30px)",
+            maskImage: "repeating-linear-gradient(to right,rgba(0,0,0,0) 0px,rgba(0,0,0,0) 30px,rgba(0,0,0,1) 30px,rgba(0,0,0,1) 30px)",
+          }
+    }
+    transition={{ duration: 1, delay: 1 }}
+    onViewportEnter={() => setIsInView(true)}
+  >
+    {isLoadeding && (
+      <div className="flex justify-center items-center h-full">
+        <div className="loader">Loading ...</div>
+      </div>
+    )}
+    <img
+      src="/HeroPic.jpeg"
+      alt="hero picture"
+      onLoad={() => {
+        setIsLoaded(true);
+        setIsLoadeding(false);
+      }}
+      className="w-full h-full object-cover object-center rounded-full"
+      style={{ display: isLoaded ? "block" : "none" }}
+    />
+  </motion.div>
+</div>
               </div>
             </div>
           </div>
